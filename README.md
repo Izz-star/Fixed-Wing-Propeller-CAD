@@ -5,7 +5,7 @@ A 3D CAD design of a two and three-blade propeller with a nominal diameter of 11
 
 ![2 blades and 3 blades preview](propeller-preview.png)
 
-🔍 *[View the 3D Model in Your Browser](3%20Blades%2011%2C5%20Inch%20Propeller.stl)*
+🔍 *[View the 3D Model in Your Browser](2-blades-11,5-inch-propeller-3-blades-11,5-inch-propeller.stl)*
 
 ## Software & Tools
 
