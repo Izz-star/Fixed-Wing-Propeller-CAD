@@ -3,7 +3,7 @@
 
 A 3D CAD design of a two and three-blade propeller with a nominal diameter of 11.5 inches and a target pitch of 5 inches, developed using *Autodesk Fusion 360* for a fixed-wing aircraft.
 
-![2 blades and 3 blades preview](2-blades-3-blades-preview.png)
+![2 blades and 3 blades preview](2-blades-and-3-blades-preview.png)
 
 🔍 *[View the 3D Model in Your Browser](3%20Blades%2011%2C5%20Inch%20Propeller.stl)*
 
