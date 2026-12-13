@@ -142,8 +142,8 @@ The completed model is exported into STL format for subsequent slicing and FDM 3
 
 | File | Description |
 |---|---|
-| | [2 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the three-blade propeller for 3D printing and visualization || [3 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the two-blades propeller for 3D printing and visualization | (.stl) | STL mesh of the two-blade propeller for 3D printing and visualization |
-| (.stl) | STL mesh of the three-blade propeller for 3D printing and visualization |
+| | [2 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the two-blades propeller for 3D printing and visualization |
+| [3 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the three-blades propeller for 3D printing and visualization | (.stl) |
 | [preview.png](preview.png) | Main CAD model preview |
 
 <!-- Kalau file di bawah ini udah di-upload ke folder yang sesuai, hapus tanda komentar ini biar barisnya muncul di tabel:
