@@ -1,5 +1,5 @@
 
-# 11.5 Inch Propeller
+# 11.5 x 5 Inch Propeller
 
 A 3D CAD design of a two and three-blade propeller with a nominal diameter of 11.5 inches and a target pitch of 5 inches, developed using *Autodesk Fusion 360* for a fixed-wing aircraft.
 
