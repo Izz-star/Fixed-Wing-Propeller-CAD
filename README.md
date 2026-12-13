@@ -3,7 +3,7 @@
 
 A 3D CAD design of a two and three-blade propeller with a nominal diameter of 11.5 inches and a target pitch of 5 inches, developed using *Autodesk Fusion 360* for a fixed-wing aircraft.
 
-![11.5 Inch Propeller](preview.png)
+![2 blades and 3 blades preview](2-blades-3-blades-preview.png)
 
 🔍 *[View the 3D Model in Your Browser](3%20Blades%2011%2C5%20Inch%20Propeller.stl)*
 
@@ -144,7 +144,8 @@ The completed model is exported into STL format for subsequent slicing and FDM 3
 |---|---|
 | [2 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the two-blades propeller for 3D printing and visualization | (.stl) |
 | [3 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the three-blades propeller for 3D printing and visualization | (.stl) |
-| [preview.png](preview.png) | Main CAD model preview |
+| [2 blades preview.png](preview.png) | Main CAD model preview |
+| [3 blades preview.png](preview.png) | Main CAD model preview |
 
 <!-- Kalau file di bawah ini udah di-upload ke folder yang sesuai, hapus tanda komentar ini biar barisnya muncul di tabel:
 | [model/propeller.step](model/propeller.step) | STEP file for CAD interoperability |
