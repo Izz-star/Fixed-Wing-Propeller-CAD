@@ -142,7 +142,7 @@ The completed model is exported into STL format for subsequent slicing and FDM 3
 
 | File | Description |
 |---|---|
-| (.stl) | STL mesh of the two-blade propeller for 3D printing and visualization |
+| | [2 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the three-blade propeller for 3D printing and visualization || [3 Blades 11,5 Inch Propeller.stl](.stl) | STL mesh of the two-blades propeller for 3D printing and visualization | (.stl) | STL mesh of the two-blade propeller for 3D printing and visualization |
 | (.stl) | STL mesh of the three-blade propeller for 3D printing and visualization |
 | [preview.png](preview.png) | Main CAD model preview |
 
